@@ -1,0 +1,47 @@
+# Local Python/Node environments and generated caches
+.venv/
+venv/
+env/
+node_modules/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Tests and local verification are intentionally outside the published scope
+tests/
+test_*.py
+*_test.py
+.pytest_cache/
+.coverage*
+htmlcov/
+.verification/
+.qa*/
+
+# Local secrets, editor files and operating-system files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.log
+*.tmp
+
+# Original datasheets are supplied locally, not published
+*.pdf
+datasheets/*
+!datasheets/.gitkeep
+
+# Keep the requested Excel deliverable; regenerate other outputs when needed
+output/*
+!output/products.xlsx
+output_json/
+.staging-*/
+*.publish-*
